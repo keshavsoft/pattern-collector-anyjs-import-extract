@@ -1,6 +1,6 @@
 {
   "name": "pattern-collector-anyjs-import-extract",
-  "version": "1.2.1",
+  "version": "1.3.1",
   "description": "A high-performance pattern collector and ESM import statement analyzer.",
   "keywords": [
     "pattern",
@@ -12,8 +12,8 @@
     "extractor"
   ],
   "dependencies": {
-    "pattern-collector-base-regex": "^1.2.1",
-    "pattern-collector-routesjs-import": "^1.4.7"
+    "pattern-collector-anyjs-import": "^1.3.1",
+    "pattern-collector-base-regex": "^1.2.1"
   },
   "type": "module",
   "exports": {

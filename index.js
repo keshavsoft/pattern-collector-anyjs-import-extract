@@ -6,10 +6,11 @@ const require = createRequire(import.meta.url);
 const v = getLatestVersion();
 const latestModule = require(`./bin/${v}/index.js`);
 
-const load = ({ fileContent, parseRegex, showLog, showLogStep1 }) => {
+const load = ({ fileContent, parseRegex, searchRegex,
+    showLog, showLogStep1 }) => {
 
     return latestModule.default({
-        fileContent, parseRegex,
+        fileContent, parseRegex, searchRegex,
         inShowLog: showLog, showLogStep1
     });
 };
